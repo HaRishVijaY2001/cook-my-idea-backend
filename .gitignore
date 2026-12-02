@@ -1,0 +1,11 @@
+# Private environment variables and secrets.
+.env
+
+# Python bytecode and virtual environments.
+__pycache__/
+*.py[cod]
+.venv/
+
+# Test and tooling caches.
+.pytest_cache/
+.mypy_cache/
